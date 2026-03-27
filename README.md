@@ -21,7 +21,7 @@
 ## 🚀 Демо-версия
 
 Посмотреть работающее приложение:  
-🔗 [GitHub Pages](https://[ваш-username].github.io/users-cards-project/)
+🔗 [GitHub Pages](https://likaMw.github.io/users_profile_api/)
 
 ---
 
