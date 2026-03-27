@@ -10,7 +10,7 @@
 
 ### Главная страница
 
-![Главная страница](screenshots/profiles.html.png)
+![Главная страница](screenshots/index.html.png)
 
 ### Страница профиля
 
